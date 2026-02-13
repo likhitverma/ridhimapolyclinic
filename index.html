@@ -1,0 +1,1622 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ridhima Polyclinic & Ortho Spine Center – Dr. Aditya Bajpai, Fatehpur</title>
+<meta name="description" content="Best Orthopedic & Spine Specialist in Fatehpur, UP. Dr. Aditya Bajpai (MBBS, D.Ortho) – Knee, Spine, Joint Replacement, Sports Injuries, ACL Surgery. Visit Ridhima Polyclinic, Civil Lines, Fatehpur." />
+<meta name="keywords" content="Best Ortho Doctor in Fatehpur, Orthopedic Clinic Near Me, Knee Specialist Fatehpur, Spine Doctor Fatehpur, ACL Surgery Fatehpur, Joint Replacement Fatehpur, Ortho Spine Center Fatehpur" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Hind:wght@300;400;500;600&family=Hind+Siliguri:wght@300;400;600&display=swap" rel="stylesheet" />
+
+<style>
+  /* ============================================
+     CSS VARIABLES & RESET
+  ============================================ */
+  :root {
+    --teal-dark:    #0a4c5f;
+    --teal-mid:     #0d6e88;
+    --teal-light:   #1a9ab8;
+    --teal-pale:    #d6eff6;
+    --cream:        #f7f3ed;
+    --warm-white:   #fdfaf7;
+    --text-dark:    #1a1a2e;
+    --text-mid:     #3a4a5c;
+    --text-light:   #6b7e8f;
+    --gold:         #c59a2e;
+    --gold-light:   #e8c96a;
+    --red-cta:      #c0392b;
+    --green-wa:     #25d366;
+    --radius:       12px;
+    --shadow-card:  0 4px 24px rgba(10,76,95,0.10);
+    --shadow-lg:    0 8px 40px rgba(10,76,95,0.15);
+    --font-en:      'Playfair Display', 'Hind', Georgia, serif;
+    --font-body-en: 'Hind', sans-serif;
+    --font-hi:      'Hind', 'Hind Siliguri', sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--font-body-en);
+    background: var(--warm-white);
+    color: var(--text-dark);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+
+  body.lang-hi { font-family: var(--font-hi); }
+  [data-lang="hi"] { display: none; }
+  [data-lang="en"] { display: block; }
+  body.lang-hi [data-lang="en"] { display: none; }
+  body.lang-hi [data-lang="hi"] { display: block; }
+  span[data-lang="en"], span[data-lang="hi"] { display: inline; }
+  body.lang-hi span[data-lang="en"] { display: none; }
+  body.lang-hi span[data-lang="hi"] { display: inline; }
+
+  img { max-width: 100%; display: block; }
+  a { text-decoration: none; color: inherit; }
+  section { padding: 72px 20px; }
+
+  .container { max-width: 1080px; margin: 0 auto; }
+  .section-title {
+    font-family: var(--font-en);
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    color: var(--teal-dark);
+    margin-bottom: 8px;
+    line-height: 1.25;
+  }
+  body.lang-hi .section-title { font-family: var(--font-hi); font-weight: 600; }
+  .section-subtitle {
+    font-size: 1rem;
+    color: var(--text-light);
+    margin-bottom: 40px;
+  }
+  .divider {
+    width: 56px; height: 4px;
+    background: linear-gradient(90deg, var(--gold), var(--teal-light));
+    border-radius: 4px;
+    margin: 12px 0 32px;
+  }
+
+  /* ============================================
+     LANGUAGE TOGGLE BAR
+  ============================================ */
+  #lang-bar {
+    background: var(--teal-dark);
+    padding: 8px 20px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    box-shadow: 0 2px 12px rgba(10,76,95,0.25);
+  }
+
+  #lang-bar span {
+    font-size: 0.78rem;
+    color: rgba(255,255,255,0.6);
+    font-family: var(--font-body-en);
+  }
+
+  .lang-toggle {
+    display: flex;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    border-radius: 20px;
+    overflow: hidden;
+  }
+
+  .lang-btn {
+    padding: 5px 16px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    background: transparent;
+    color: rgba(255,255,255,0.65);
+    border: none;
+    transition: background 0.25s, color 0.25s;
+    letter-spacing: 0.03em;
+    font-family: var(--font-body-en);
+  }
+
+  .lang-btn.active {
+    background: var(--gold);
+    color: var(--teal-dark);
+  }
+
+  .clinic-quick-info {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.55);
+    margin-right: auto;
+  }
+
+  /* ============================================
+     HERO SECTION
+  ============================================ */
+  #hero {
+    background: linear-gradient(135deg, var(--teal-dark) 0%, #0d5a70 55%, #1a7a96 100%);
+    padding: 0;
+    min-height: 92vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 20% 80%, rgba(26,154,184,0.25) 0%, transparent 55%),
+      radial-gradient(ellipse at 85% 10%, rgba(197,154,46,0.18) 0%, transparent 45%);
+    pointer-events: none;
+  }
+
+  .hero-content {
+    padding: 64px 48px 64px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(197,154,46,0.18);
+    border: 1px solid rgba(197,154,46,0.45);
+    color: var(--gold-light);
+    font-size: 0.78rem;
+    font-weight: 600;
+    padding: 5px 14px;
+    border-radius: 20px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    width: fit-content;
+  }
+
+  .hero-heading {
+    font-family: var(--font-en);
+    font-size: clamp(1.9rem, 4.5vw, 3.2rem);
+    color: #fff;
+    line-height: 1.2;
+  }
+  body.lang-hi .hero-heading { font-family: var(--font-hi); font-weight: 700; }
+
+  .hero-heading span { color: var(--gold-light); }
+
+  .hero-subtext {
+    font-size: 1rem;
+    color: rgba(255,255,255,0.78);
+    max-width: 440px;
+    line-height: 1.75;
+  }
+
+  .hero-doctor-name {
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: #fff;
+    line-height: 1.3;
+  }
+
+  .hero-doctor-qual {
+    font-size: 0.85rem;
+    color: var(--gold-light);
+    margin-top: 2px;
+  }
+
+  .hero-cta-group {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 8px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 13px 24px;
+    border-radius: 8px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+    font-family: inherit;
+  }
+  .btn:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.2); }
+  .btn:active { transform: translateY(0); }
+
+  .btn-call {
+    background: var(--red-cta);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(192,57,43,0.4);
+  }
+
+  .btn-whatsapp {
+    background: var(--green-wa);
+    color: #fff;
+    box-shadow: 0 4px 16px rgba(37,211,102,0.35);
+  }
+
+  .btn-directions {
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    border: 1.5px solid rgba(255,255,255,0.35);
+    backdrop-filter: blur(8px);
+  }
+
+  .hero-image-panel {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-image-panel::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, var(--teal-dark) 0%, transparent 30%);
+    z-index: 1;
+  }
+
+  .hero-img-placeholder {
+    width: 100%;
+    height: 100%;
+    min-height: 480px;
+    background: linear-gradient(160deg, #1a7a96, #0a4c5f);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: rgba(255,255,255,0.35);
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 24px;
+  }
+
+  .img-placeholder-icon {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.08);
+    border: 2px dashed rgba(255,255,255,0.25);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 2rem;
+  }
+
+  .placeholder-label {
+    font-size: 0.75rem;
+    color: rgba(255,255,255,0.4);
+    background: rgba(0,0,0,0.2);
+    padding: 4px 10px;
+    border-radius: 4px;
+    display: inline-block;
+    margin-top: 4px;
+  }
+
+  /* Generic image placeholder card */
+  .img-placeholder {
+    background: linear-gradient(135deg, var(--teal-pale), #c8e8f0);
+    border: 2px dashed rgba(10,76,95,0.2);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--teal-mid);
+    font-size: 0.8rem;
+    text-align: center;
+    padding: 32px 16px;
+    min-height: 200px;
+  }
+
+  .img-placeholder .ph-icon { font-size: 2.4rem; opacity: 0.55; }
+
+  /* ============================================
+     DOCTOR INTRO
+  ============================================ */
+  #doctor {
+    background: var(--cream);
+    position: relative;
+    overflow: hidden;
+  }
+
+  #doctor::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(197,154,46,0.08) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .doctor-grid {
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .doctor-photo-col {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .doctor-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: var(--shadow-card);
+    text-align: center;
+    border-top: 4px solid var(--gold);
+  }
+
+  .doctor-card .doc-img-placeholder {
+    width: 140px; height: 140px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--teal-pale), #b5dce8);
+    border: 3px solid var(--gold-light);
+    margin: 0 auto 16px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 0.7rem;
+    color: var(--teal-mid);
+    text-align: center;
+    padding: 16px;
+  }
+
+  .doctor-card .doc-name {
+    font-family: var(--font-en);
+    font-size: 1.4rem;
+    color: var(--teal-dark);
+    line-height: 1.2;
+  }
+  body.lang-hi .doctor-card .doc-name { font-family: var(--font-hi); font-weight: 600; }
+
+  .doctor-card .doc-qual {
+    font-size: 0.85rem;
+    color: var(--gold);
+    font-weight: 600;
+    margin: 4px 0 12px;
+    letter-spacing: 0.04em;
+  }
+
+  .doc-spec-tag {
+    display: inline-block;
+    background: var(--teal-pale);
+    color: var(--teal-dark);
+    font-size: 0.74rem;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin: 3px;
+  }
+
+  .doctor-bio {
+    font-size: 1rem;
+    color: var(--text-mid);
+    line-height: 1.85;
+  }
+
+  .doctor-bio p { margin-bottom: 16px; }
+
+  .trust-point {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(10,76,95,0.07);
+  }
+
+  .trust-point:last-child { border-bottom: none; }
+
+  .tp-icon {
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .tp-text strong {
+    display: block;
+    font-size: 0.95rem;
+    color: var(--teal-dark);
+    margin-bottom: 2px;
+  }
+
+  .tp-text span {
+    font-size: 0.88rem;
+    color: var(--text-light);
+  }
+
+  /* ============================================
+     TREATMENTS
+  ============================================ */
+  #treatments {
+    background: var(--warm-white);
+  }
+
+  .treatments-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+
+  .treatment-card {
+    background: #fff;
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+    transition: transform 0.25s, box-shadow 0.25s;
+    border-bottom: 3px solid var(--teal-light);
+  }
+
+  .treatment-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .treatment-img {
+    height: 160px;
+  }
+
+  .treatment-body {
+    padding: 20px;
+  }
+
+  .treatment-title {
+    font-family: var(--font-en);
+    font-size: 1.1rem;
+    color: var(--teal-dark);
+    margin-bottom: 10px;
+  }
+  body.lang-hi .treatment-title { font-family: var(--font-hi); font-weight: 600; }
+
+  .treatment-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+
+  .treatment-list li {
+    font-size: 0.88rem;
+    color: var(--text-mid);
+    padding-left: 20px;
+    position: relative;
+  }
+
+  .treatment-list li::before {
+    content: '✦';
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-size: 0.65rem;
+    top: 3px;
+  }
+
+  /* ============================================
+     GALLERY
+  ============================================ */
+  #gallery {
+    background: var(--teal-dark);
+    position: relative;
+    overflow: hidden;
+  }
+
+  #gallery::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 60% 50%, rgba(26,154,184,0.18) 0%, transparent 60%);
+    pointer-events: none;
+  }
+
+  #gallery .section-title { color: #fff; }
+  #gallery .section-subtitle { color: rgba(255,255,255,0.6); }
+  #gallery .divider { background: linear-gradient(90deg, var(--gold), var(--teal-light)); }
+
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto auto;
+    gap: 16px;
+  }
+
+  .gallery-item {
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .gallery-item:first-child {
+    grid-column: 1 / 3;
+  }
+
+  .gallery-img-placeholder {
+    background: linear-gradient(135deg, rgba(255,255,255,0.07), rgba(255,255,255,0.03));
+    border: 1.5px dashed rgba(255,255,255,0.2);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 28px 16px;
+    min-height: 170px;
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    font-size: 0.78rem;
+  }
+
+  .gallery-img-placeholder .ph-icon { font-size: 2rem; opacity: 0.7; }
+
+  /* ============================================
+     ADDRESS & TIMINGS
+  ============================================ */
+  #address {
+    background: var(--cream);
+  }
+
+  .address-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .address-card {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 28px;
+    box-shadow: var(--shadow-card);
+    border-left: 4px solid var(--teal-light);
+  }
+
+  .address-card h3 {
+    font-family: var(--font-en);
+    font-size: 1.1rem;
+    color: var(--teal-dark);
+    margin-bottom: 14px;
+  }
+  body.lang-hi .address-card h3 { font-family: var(--font-hi); font-weight: 600; }
+
+  .address-line {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+    font-size: 0.92rem;
+    color: var(--text-mid);
+  }
+
+  .address-line .icon { flex-shrink: 0; margin-top: 2px; }
+  .address-line .landmark {
+    font-size: 0.82rem;
+    color: var(--text-light);
+    font-style: italic;
+    margin-top: 2px;
+  }
+
+  .timings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    margin-top: 8px;
+  }
+
+  .timings-table th {
+    background: var(--teal-dark);
+    color: #fff;
+    padding: 9px 14px;
+    text-align: left;
+    font-weight: 500;
+  }
+
+  .timings-table tr:nth-child(even) { background: var(--teal-pale); }
+  .timings-table td { padding: 9px 14px; color: var(--text-mid); border-bottom: 1px solid rgba(10,76,95,0.07); }
+
+  .badge-open {
+    display: inline-block;
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 10px;
+  }
+
+  .map-placeholder {
+    width: 100%;
+    min-height: 260px;
+    background: linear-gradient(135deg, var(--teal-pale), #b8dde8);
+    border-radius: var(--radius);
+    border: 2px dashed rgba(10,76,95,0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: var(--teal-mid);
+    font-size: 0.82rem;
+    text-align: center;
+    padding: 24px;
+    margin-top: 16px;
+  }
+
+  /* ============================================
+     TRUST SECTION
+  ============================================ */
+  #trust {
+    background: #fff;
+    position: relative;
+    overflow: hidden;
+  }
+
+  #trust::after {
+    content: '';
+    position: absolute;
+    bottom: -80px; left: -80px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(197,154,46,0.06) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .trust-card {
+    background: var(--warm-white);
+    border-radius: var(--radius);
+    padding: 24px;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    transition: transform 0.2s;
+    border-top: 3px solid transparent;
+  }
+
+  .trust-card:hover {
+    transform: translateY(-3px);
+    border-top-color: var(--gold);
+  }
+
+  .trust-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+    width: 52px; height: 52px;
+    background: var(--teal-pale);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .trust-text h4 {
+    font-size: 0.98rem;
+    font-weight: 600;
+    color: var(--teal-dark);
+    margin-bottom: 4px;
+  }
+
+  .trust-text p {
+    font-size: 0.86rem;
+    color: var(--text-light);
+    line-height: 1.6;
+  }
+
+  /* ============================================
+     CONTACT CTA
+  ============================================ */
+  #contact {
+    background: linear-gradient(135deg, var(--teal-dark), #0d5a70);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 80px 20px;
+  }
+
+  #contact::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 50% 50%, rgba(26,154,184,0.2) 0%, transparent 65%);
+    pointer-events: none;
+  }
+
+  #contact .section-title { color: #fff; }
+  #contact .section-subtitle { color: rgba(255,255,255,0.65); margin-bottom: 32px; }
+  #contact .divider { margin: 12px auto 32px; }
+
+  .contact-reassurance {
+    font-size: 1.05rem;
+    color: rgba(255,255,255,0.8);
+    max-width: 540px;
+    margin: 0 auto 36px;
+    line-height: 1.8;
+  }
+
+  .contact-cta-group {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  .contact-info-row {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    flex-wrap: wrap;
+    margin-top: 32px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+  }
+
+  .contact-info-item {
+    text-align: center;
+    color: rgba(255,255,255,0.7);
+  }
+
+  .contact-info-item strong {
+    display: block;
+    color: var(--gold-light);
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+  }
+
+  .contact-info-item span { font-size: 0.88rem; }
+
+  /* ============================================
+     SEO FOOTER
+  ============================================ */
+  footer {
+    background: var(--text-dark);
+    color: rgba(255,255,255,0.45);
+    padding: 32px 20px;
+    font-size: 0.78rem;
+    line-height: 1.9;
+  }
+
+  .footer-inner {
+    max-width: 1080px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+
+  footer h4 {
+    color: rgba(255,255,255,0.7);
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  footer p { margin-bottom: 6px; }
+
+  .footer-seo-keywords {
+    color: rgba(255,255,255,0.3);
+    font-size: 0.72rem;
+    line-height: 1.7;
+  }
+
+  .footer-bottom {
+    max-width: 1080px;
+    margin: 24px auto 0;
+    padding-top: 16px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    text-align: center;
+    font-size: 0.74rem;
+    color: rgba(255,255,255,0.25);
+  }
+
+  .disclaimer {
+    background: rgba(255,255,255,0.04);
+    border-left: 3px solid rgba(255,255,255,0.12);
+    padding: 10px 14px;
+    border-radius: 4px;
+    font-size: 0.73rem;
+    color: rgba(255,255,255,0.3);
+    margin-top: 16px;
+  }
+
+  /* ============================================
+     RESPONSIVE
+  ============================================ */
+  @media (max-width: 860px) {
+    #hero {
+      grid-template-columns: 1fr;
+      min-height: auto;
+    }
+    .hero-content { padding: 48px 24px 40px; }
+    .hero-image-panel { display: none; }
+    .doctor-grid { grid-template-columns: 1fr; }
+    .address-grid { grid-template-columns: 1fr; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; }
+    .gallery-item:first-child { grid-column: 1 / 3; }
+    .footer-inner { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 520px) {
+    section { padding: 52px 16px; }
+    .gallery-grid { grid-template-columns: 1fr; }
+    .gallery-item:first-child { grid-column: 1; }
+    .hero-cta-group { flex-direction: column; }
+    .btn { justify-content: center; }
+    .contact-info-row { gap: 20px; }
+  }
+
+  /* ============================================
+     ENTRY ANIMATIONS
+  ============================================ */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-badge    { animation: fadeUp 0.5s ease both; animation-delay: 0.1s; }
+  .hero-heading  { animation: fadeUp 0.5s ease both; animation-delay: 0.2s; }
+  .hero-subtext  { animation: fadeUp 0.5s ease both; animation-delay: 0.3s; }
+  .hero-doctor-name { animation: fadeUp 0.5s ease both; animation-delay: 0.35s; }
+  .hero-cta-group { animation: fadeUp 0.5s ease both; animation-delay: 0.45s; }
+</style>
+</head>
+
+<body>
+
+<!-- ===== LANGUAGE TOGGLE BAR ===== -->
+<div id="lang-bar">
+  <span class="clinic-quick-info">Ridhima Polyclinic · Fatehpur, UP</span>
+  <div class="lang-toggle" role="group" aria-label="Language selector">
+    <button class="lang-btn active" id="btn-en" onclick="setLang('en')" aria-pressed="true">EN</button>
+    <button class="lang-btn" id="btn-hi" onclick="setLang('hi')" aria-pressed="false">हिंदी</button>
+  </div>
+</div>
+
+
+<!-- ===== SECTION 1: HERO ===== -->
+<section id="hero" aria-label="Hero">
+  <div class="hero-content">
+
+    <!-- EN content -->
+    <div data-lang="en">
+      <div class="hero-badge">🏥 Orthopedic &amp; Spine Specialist</div>
+      <h1 class="hero-heading">
+        Trusted Bone, Joint<br />&amp; <span>Spine Care</span><br />in Fatehpur
+      </h1>
+      <p class="hero-subtext">
+        Get honest advice, careful diagnosis, and the right treatment — without unnecessary procedures.
+        Your comfort and recovery come first.
+      </p>
+      <div>
+        <p class="hero-doctor-name">Dr. Aditya Bajpai</p>
+        <p class="hero-doctor-qual">MBBS, D. Ortho — Orthopedic &amp; Spine Surgeon</p>
+      </div>
+      <div class="hero-cta-group">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-call">📞 Call Now</a>
+        <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-whatsapp">💬 WhatsApp</a>
+        <a href="https://maps.google.com/?q=House+151+Civil+Lines+Fatehpur+UP" target="_blank" class="btn btn-directions">📍 Get Directions</a>
+      </div>
+    </div>
+
+    <!-- HI content -->
+    <div data-lang="hi">
+      <div class="hero-badge">🏥 हड्डी, जोड़ और रीढ़ के विशेषज्ञ</div>
+      <h1 class="hero-heading">
+        फतेहपुर में <span>विश्वसनीय</span><br />हड्डी, जोड़<br />और रीढ़ का इलाज
+      </h1>
+      <p class="hero-subtext">
+        सही जाँच, ईमानदार सलाह और जरूरी इलाज — बिना किसी अनावश्यक खर्च के।
+        आपकी सेहत और आराम हमारी प्राथमिकता है।
+      </p>
+      <div>
+        <p class="hero-doctor-name">डा. आदित्य बाजपेयी</p>
+        <p class="hero-doctor-qual">MBBS, D. Ortho — ऑर्थोपेडिक एवं स्पाइन सर्जन</p>
+      </div>
+      <div class="hero-cta-group">
+        <a href="tel:+91XXXXXXXXXX" class="btn btn-call">📞 अभी कॉल करें</a>
+        <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-whatsapp">💬 WhatsApp</a>
+        <a href="https://maps.google.com/?q=House+151+Civil+Lines+Fatehpur+UP" target="_blank" class="btn btn-directions">📍 रास्ता देखें</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Image Panel -->
+  <div class="hero-image-panel">
+    <div class="hero-img-placeholder">
+      <div class="img-placeholder-icon">👨‍⚕️</div>
+      <p>Replace with Doctor's<br />Professional Photo</p>
+      <span class="placeholder-label"><img src="./images/doc.png" /></span>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== SECTION 2: DOCTOR INTRODUCTION ===== -->
+<section id="doctor">
+  <div class="container">
+    <div class="doctor-grid">
+
+      <!-- Left: Photo & Card -->
+      <div class="doctor-photo-col">
+        <div class="doctor-card">
+          <div class="doc-img-placeholder">
+            <br /><span style="font-size:0.68rem;opacity:0.7;"><img src="./images/doc.png" /></span>
+          </div>
+          <h2 class="doc-name">
+            <span data-lang="en">Dr. Aditya Bajpai</span>
+            <span data-lang="hi">डा. आदित्य बाजपेयी</span>
+          </h2>
+          <p class="doc-qual">MBBS, D. Ortho</p>
+          <div>
+            <span class="doc-spec-tag"><span data-lang="en">Knee Specialist</span><span data-lang="hi">घुटना विशेषज्ञ</span></span>
+            <span class="doc-spec-tag"><span data-lang="en">Spine Care</span><span data-lang="hi">रीढ़ विशेषज्ञ</span></span>
+            <span class="doc-spec-tag"><span data-lang="en">Sports Injuries</span><span data-lang="hi">खेल चोट</span></span>
+            <span class="doc-spec-tag"><span data-lang="en">Joint Replacement</span><span data-lang="hi">जोड़ प्रत्यारोपण</span></span>
+          </div>
+        </div>
+
+        <div class="img-placeholder">
+          <span class="ph-icon">🤝</span>
+          <span>[Image Placeholder: Doctor Treating / Consulting Patient]</span>
+        </div>
+      </div>
+
+      <!-- Right: Bio -->
+      <div>
+        <!-- EN -->
+        <div data-lang="en">
+          <h2 class="section-title">About Dr. Aditya Bajpai</h2>
+          <div class="divider"></div>
+          <div class="doctor-bio">
+            <p>
+              Dr. Aditya Bajpai is a qualified orthopedic specialist practicing at
+              Ridhima Polyclinic &amp; Ortho Spine Center, Fatehpur. Trained with MBBS and
+              D. Ortho degrees, he brings a patient-first approach to every consultation —
+              taking time to understand each patient's specific problem before recommending
+              any treatment.
+            </p>
+            <p>
+              He is experienced in managing conditions such as knee and joint pain, spine
+              and disc problems, sports injuries, and arthritis. He performs arthroscopic
+              (key-hole) surgeries for ACL and PCL ligament injuries, as well as hip and
+              knee joint replacement procedures.
+            </p>
+            <p>
+              Dr. Bajpai believes in ethical practice: treating only what needs to be
+              treated, explaining the condition clearly, and making sure patients are
+              comfortable and confident before any procedure.
+            </p>
+          </div>
+
+          <div style="margin-top:28px;">
+            <div class="trust-point">
+              <span class="tp-icon">🎓</span>
+              <div class="tp-text">
+                <strong>Qualified &amp; Trained</strong>
+                <span>MBBS + D. Ortho — Government-recognised orthopedic qualification</span>
+              </div>
+            </div>
+            <div class="trust-point">
+              <span class="tp-icon">💬</span>
+              <div class="tp-text">
+                <strong>Clear Communication</strong>
+                <span>He explains your condition in simple language, so you understand what is happening and why</span>
+              </div>
+            </div>
+            <div class="trust-point">
+              <span class="tp-icon">⚖️</span>
+              <div class="tp-text">
+                <strong>Ethical Practice</strong>
+                <span>No unnecessary tests or procedures — only what your condition genuinely requires</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- HI -->
+        <div data-lang="hi">
+          <h2 class="section-title">डॉक्टर के बारे में</h2>
+          <div class="divider"></div>
+          <div class="doctor-bio">
+            <p>
+              डा. आदित्य बाजपेयी, रिद्धिमा पॉलीक्लीनिक एण्ड आर्थोस्पाइन सेन्टर, फतेहपुर में
+              हड्डी एवं जोड़ रोग के विशेषज्ञ हैं। उन्होंने MBBS और D. Ortho की पढ़ाई पूरी की है।
+              वे हर मरीज़ को ध्यान से सुनते हैं और समझते हैं — उसके बाद ही इलाज की सलाह देते हैं।
+            </p>
+            <p>
+              उन्हें घुटने का दर्द, रीढ़ की समस्या, खेल के दौरान लगी चोट, जोड़ों की तकलीफ और
+              गठिया जैसी बीमारियों के इलाज का अच्छा अनुभव है। वे ACL/PCL की चोट के लिए
+              दूरबीन (की-होल) सर्जरी और घुटने-कूल्हे का जोड़ बदलने की सर्जरी भी करते हैं।
+            </p>
+            <p>
+              डा. बाजपेयी ईमानदारी से इलाज करने में विश्वास रखते हैं — बिना जरूरत की जाँच
+              या इलाज के। वे मरीज़ को पूरी जानकारी देते हैं ताकि वह खुद सही फैसला कर सके।
+            </p>
+          </div>
+
+          <div style="margin-top:28px;">
+            <div class="trust-point">
+              <span class="tp-icon">🎓</span>
+              <div class="tp-text">
+                <strong>योग्य और प्रशिक्षित डॉक्टर</strong>
+                <span>MBBS + D. Ortho — सरकारी मान्यता प्राप्त योग्यता</span>
+              </div>
+            </div>
+            <div class="trust-point">
+              <span class="tp-icon">💬</span>
+              <div class="tp-text">
+                <strong>सरल भाषा में समझाते हैं</strong>
+                <span>बीमारी की जानकारी आसान हिंदी में — ताकि कोई भ्रम न रहे</span>
+              </div>
+            </div>
+            <div class="trust-point">
+              <span class="tp-icon">⚖️</span>
+              <div class="tp-text">
+                <strong>ईमानदार इलाज</strong>
+                <span>बिना जरूरत कोई जाँच या दवाई नहीं — सिर्फ जो वाकई जरूरी हो</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== SECTION 3: TREATMENTS & SERVICES ===== -->
+<section id="treatments">
+  <div class="container">
+
+    <!-- EN -->
+    <div data-lang="en">
+      <h2 class="section-title">Treatments &amp; Services</h2>
+      <p class="section-subtitle">Conditions we treat — explained simply</p>
+      <div class="divider"></div>
+    </div>
+
+    <!-- HI -->
+    <div data-lang="hi">
+      <h2 class="section-title">इलाज और सुविधाएँ</h2>
+      <p class="section-subtitle">हम किन बीमारियों का इलाज करते हैं</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="treatments-grid">
+
+      <!-- Card 1: Knee -->
+      <div class="treatment-card">
+        <div class="treatment-img img-placeholder" style="border-radius:0; min-height:160px;">
+          <span class="ph-icon"><img src="./images/serv.png" width="50%"/></span>
+          <span>dsdsdsdsd</span>
+        </div>
+        <div class="treatment-body">
+          <div data-lang="en">
+            <h3 class="treatment-title">Knee Conditions</h3>
+            <ul class="treatment-list">
+              <li>Knee pain &amp; swelling</li>
+              <li>Knee arthritis (Osteoarthritis)</li>
+              <li>ACL &amp; PCL ligament injury (arthroscopic / key-hole surgery)</li>
+              <li>Cartilage and meniscus problems</li>
+              <li>Knee replacement surgery</li>
+            </ul>
+          </div>
+          <div data-lang="hi">
+            <h3 class="treatment-title">घुटने की समस्याएँ</h3>
+            <ul class="treatment-list">
+              <li>घुटने में दर्द और सूजन</li>
+              <li>घुटने का गठिया (ऑस्टियोआर्थराइटिस)</li>
+              <li>ACL/PCL लिगामेंट की चोट (दूरबीन/की-होल सर्जरी)</li>
+              <li>कार्टिलेज और मेनिस्कस की तकलीफ</li>
+              <li>घुटना प्रत्यारोपण (Knee Replacement)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Spine -->
+      <div class="treatment-card">
+        <div class="treatment-img img-placeholder" style="border-radius:0; min-height:160px;">
+          <span class="ph-icon">🦴</span>
+          <span>[Image Placeholder: Spine / Back Treatment]</span>
+        </div>
+        <div class="treatment-body">
+          <div data-lang="en">
+            <h3 class="treatment-title">Spine &amp; Back Pain</h3>
+            <ul class="treatment-list">
+              <li>Lower back pain</li>
+              <li>Neck pain &amp; stiffness</li>
+              <li>Slip disc / disc bulge</li>
+              <li>Sciatica (pain running down the leg)</li>
+              <li>Spine-related weakness or numbness</li>
+            </ul>
+          </div>
+          <div data-lang="hi">
+            <h3 class="treatment-title">रीढ़ और पीठ दर्द</h3>
+            <ul class="treatment-list">
+              <li>कमर दर्द (Lower Back Pain)</li>
+              <li>गर्दन दर्द और अकड़न</li>
+              <li>स्लिप डिस्क / डिस्क की समस्या</li>
+              <li>साइटिका (पैर में दर्द जाना)</li>
+              <li>रीढ़ से जुड़ी कमजोरी या सुन्नपन</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Joint Replacement & Sports -->
+      <div class="treatment-card">
+        <div class="treatment-img img-placeholder" style="border-radius:0; min-height:160px;">
+          <span class="ph-icon">🏃</span>
+          <span>[Image Placeholder: Joint Replacement / Sports Injury]</span>
+        </div>
+        <div class="treatment-body">
+          <div data-lang="en">
+            <h3 class="treatment-title">Joints, Hip &amp; Sports Injuries</h3>
+            <ul class="treatment-list">
+              <li>Hip joint replacement</li>
+              <li>Shoulder &amp; elbow pain</li>
+              <li>Sports injuries (fractures, sprains, muscle tears)</li>
+              <li>Fractures &amp; broken bones</li>
+              <li>General bone &amp; joint problems</li>
+            </ul>
+          </div>
+          <div data-lang="hi">
+            <h3 class="treatment-title">जोड़, कूल्हा और खेल चोट</h3>
+            <ul class="treatment-list">
+              <li>कूल्हा प्रत्यारोपण (Hip Replacement)</li>
+              <li>कंधे और कोहनी का दर्द</li>
+              <li>खेल में लगी चोट (फ्रैक्चर, मोच, मांसपेशी)</li>
+              <li>हड्डी टूटना (Fracture)</li>
+              <li>सामान्य हड्डी-जोड़ की समस्याएँ</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== SECTION 4: CLINIC GALLERY ===== -->
+<section id="gallery">
+  <div class="container">
+
+    <!-- EN -->
+    <div data-lang="en">
+      <h2 class="section-title">Clinic &amp; Facilities</h2>
+      <p class="section-subtitle">A look at our clean, patient-friendly clinic space</p>
+      <div class="divider"></div>
+    </div>
+
+    <!-- HI -->
+    <div data-lang="hi">
+      <h2 class="section-title">क्लिनिक और सुविधाएँ</h2>
+      <p class="section-subtitle">हमारे स्वच्छ और सुविधाजनक क्लिनिक की एक झलक</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <div class="gallery-img-placeholder" style="min-height:220px;">
+          <span class="ph-icon"><img src="./images/recp.png" width="100%"/></span>
+          <span>[Image Placeholder: Clinic Reception / Entrance]</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img-placeholder">
+          <span class="ph-icon">🪑</span>
+          <span>[Image Placeholder: Waiting Area]</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img-placeholder">
+          <span class="ph-icon">🛏️</span>
+          <span>[Image Placeholder: Treatment / Consultation Room]</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img-placeholder">
+          <span class="ph-icon">👩‍⚕️</span>
+          <span>[Image Placeholder: Doctor / Staff Photo]</span>
+        </div>
+      </div>
+      <div class="gallery-item">
+        <div class="gallery-img-placeholder">
+          <span class="ph-icon">🔬</span>
+          <span>[Image Placeholder: Medical Equipment / OT View]</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== SECTION 5: ADDRESS & OPD TIMINGS ===== -->
+<section id="address">
+  <div class="container">
+
+    <!-- EN -->
+    <div data-lang="en">
+      <h2 class="section-title">Clinic Address &amp; OPD Timings</h2>
+      <p class="section-subtitle">Visit us at our clinic in Civil Lines, Fatehpur</p>
+      <div class="divider"></div>
+    </div>
+
+    <!-- HI -->
+    <div data-lang="hi">
+      <h2 class="section-title">क्लिनिक का पता और OPD समय</h2>
+      <p class="section-subtitle">हमसे मिलें — सिविल लाइन्स, फतेहपुर</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="address-grid">
+
+      <!-- Address Card -->
+      <div>
+        <div class="address-card">
+
+          <!-- EN -->
+          <div data-lang="en">
+            <h3>📍 Our Address</h3>
+            <div class="address-line">
+              <span class="icon">🏠</span>
+              <div>
+                House No. 151, Near DM Office Road,<br />
+                Civil Lines, Fatehpur,<br />
+                Uttar Pradesh – 212601
+              </div>
+            </div>
+            <div class="address-line">
+              <span class="icon">🗺️</span>
+              <div>
+                <span class="landmark">Near DM Office Road, Civil Lines, Fatehpur</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- HI -->
+          <div data-lang="hi">
+            <h3>📍 हमारा पता</h3>
+            <div class="address-line">
+              <span class="icon">🏠</span>
+              <div>
+                मकान नं. 151, DM ऑफिस रोड के पास,<br />
+                सिविल लाइन्स, फतेहपुर,<br />
+                उत्तर प्रदेश – 212601
+              </div>
+            </div>
+            <div class="address-line">
+              <span class="icon">🗺️</span>
+              <div>
+                <span class="landmark">बिजली ऑफिस के सामने, बुलेट चौराहा, फतेहपुर</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Map Placeholder -->
+        <div class="map-placeholder">
+          <span style="font-size:2.5rem;">🗺️</span>
+          <strong style="color:var(--teal-dark);">[Image / Embed Placeholder: Google Map]</strong>
+          <span style="font-size:0.78rem; color:var(--text-light);">
+            Embed Google Map here — search:<br/>
+            "Ridhima Polyclinic Civil Lines Fatehpur"
+          </span>
+        </div>
+      </div>
+
+      <!-- Timings Table -->
+      <div>
+        <div class="address-card">
+
+          <!-- EN -->
+          <div data-lang="en">
+            <h3>🕐 OPD Timings</h3>
+            <table class="timings-table">
+              <thead>
+                <tr><th>Day</th><th>Morning</th><th>Evening</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Monday – Wednesday<br/>Friday – Saturday</strong></td>
+                  <td>9:00 AM – 2:00 PM</td>
+                  <td>4:00 PM – 8:00 PM</td>
+                </tr>
+                <tr>
+                  <td><strong>Sunday</strong></td>
+                  <td colspan="2" style="text-align:center;">9:00 AM – 5:00 PM</td>
+                </tr>
+                <tr>
+                  <td><strong>Thursday</strong></td>
+                  <td colspan="2" style="text-align:center; color:var(--red-cta);">Closed</td>
+                </tr>
+              </tbody>
+            </table>
+            <p style="font-size:0.8rem; color:var(--text-light); margin-top:12px;">
+              ℹ️ OPD is available Friday through Wednesday. Closed on Thursdays. For urgent concerns, please call first.
+            </p>
+          </div>
+
+          <!-- HI -->
+          <div data-lang="hi">
+            <h3>🕐 OPD का समय</h3>
+            <table class="timings-table">
+              <thead>
+                <tr><th>दिन</th><th>सुबह</th><th>शाम</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>सोमवार – बुधवार<br/>शुक्रवार – शनिवार</strong></td>
+                  <td>सुबह 9 – दोपहर 2</td>
+                  <td>शाम 4 – रात 8</td>
+                </tr>
+                <tr>
+                  <td><strong>रविवार</strong></td>
+                  <td colspan="2" style="text-align:center;">सुबह 9 – शाम 5</td>
+                </tr>
+                <tr>
+                  <td><strong>गुरुवार</strong></td>
+                  <td colspan="2" style="text-align:center; color:var(--red-cta);">बंद रहता है</td>
+                </tr>
+              </tbody>
+            </table>
+            <p style="font-size:0.8rem; color:var(--text-light); margin-top:12px;">
+              ℹ️ OPD शुक्रवार से बुधवार तक चलती है। गुरुवार को क्लिनिक बंद रहता है। तुरंत जरूरत हो तो पहले फोन करें।
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== SECTION 6: WHY PATIENTS TRUST US ===== -->
+<section id="trust">
+  <div class="container">
+
+    <!-- EN -->
+    <div data-lang="en">
+      <h2 class="section-title">Why Patients Trust This Clinic</h2>
+      <p class="section-subtitle">A few honest reasons our patients keep coming back</p>
+      <div class="divider"></div>
+    </div>
+
+    <!-- HI -->
+    <div data-lang="hi">
+      <h2 class="section-title">मरीज़ हम पर भरोसा क्यों करते हैं</h2>
+      <p class="section-subtitle">कुछ सच्ची वजहें जो हमारे मरीज़ों को वापस लाती हैं</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="trust-grid">
+
+      <div class="trust-card">
+        <div class="trust-icon">🔍</div>
+        <div class="trust-text">
+          <h4><span data-lang="en">Careful Diagnosis First</span><span data-lang="hi">पहले सही जाँच</span></h4>
+          <p>
+            <span data-lang="en">Dr. Bajpai takes time to understand your problem fully before suggesting any treatment. No hurry, no assumptions.</span>
+            <span data-lang="hi">डा. बाजपेयी आपकी तकलीफ को पूरी तरह समझते हैं — उसके बाद ही इलाज बताते हैं। जल्दबाज़ी नहीं, अनुमान नहीं।</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon">💡</div>
+        <div class="trust-text">
+          <h4><span data-lang="en">Simple Explanations</span><span data-lang="hi">आसान भाषा में समझाते हैं</span></h4>
+          <p>
+            <span data-lang="en">Your condition and treatment are explained in plain language — no confusing medical terms. You always know what is happening.</span>
+            <span data-lang="hi">आपकी बीमारी और इलाज सरल भाषा में बताया जाता है — कोई उलझन नहीं, कोई पर्दा नहीं।</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon">🚫</div>
+        <div class="trust-text">
+          <h4><span data-lang="en">No Unnecessary Tests or Medicines</span><span data-lang="hi">फालतू जाँच या दवाई नहीं</span></h4>
+          <p>
+            <span data-lang="en">We prescribe only what is clinically needed. No extra investigations, no unnecessary medications.</span>
+            <span data-lang="hi">सिर्फ वही जाँच और दवाई जो सच में जरूरी हो — न ज्यादा, न कम।</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon">🤝</div>
+        <div class="trust-text">
+          <h4><span data-lang="en">Patient-Friendly Environment</span><span data-lang="hi">मरीज़ के अनुकूल माहौल</span></h4>
+          <p>
+            <span data-lang="en">The clinic is calm, clean, and welcoming. Staff are courteous and approachable for all age groups.</span>
+            <span data-lang="hi">क्लिनिक साफ-सुथरी और शांत है। स्टाफ सभी उम्र के मरीज़ों से विनम्रता से पेश आता है।</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon">📍</div>
+        <div class="trust-text">
+          <h4><span data-lang="en">Accessible Location in Fatehpur</span><span data-lang="hi">फतेहपुर में सुविधाजनक जगह</span></h4>
+          <p>
+            <span data-lang="en">Located in Civil Lines, Fatehpur — easily reachable from nearby areas. Ample space for patients and attendants.</span>
+            <span data-lang="hi">सिविल लाइन्स, फतेहपुर में — आस-पास के इलाके से आसानी से पहुँचा जा सकता है।</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="trust-card">
+        <div class="trust-icon">🏅</div>
+        <div class="trust-text">
+          <h4><span data-lang="en">Qualified Specialist, Local Care</span><span data-lang="hi">योग्य डॉक्टर, अपने शहर में</span></h4>
+          <p>
+            <span data-lang="en">Quality orthopedic care — right here in Fatehpur, without the need to travel to bigger cities for a specialist.</span>
+            <span data-lang="hi">अब बड़े शहर जाने की जरूरत नहीं — फतेहपुर में ही योग्य ऑर्थोपेडिक विशेषज्ञ उपलब्ध हैं।</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ===== SECTION 7: CONTACT CTA ===== -->
+<section id="contact">
+  <div class="container" style="position:relative;z-index:2;">
+
+    <!-- EN -->
+    <div data-lang="en">
+      <h2 class="section-title">Have a Bone, Joint, or Back Problem?</h2>
+      <p class="section-subtitle">Come see us — a proper evaluation is always the first step.</p>
+      <div class="divider"></div>
+      <p class="contact-reassurance">
+        You don't need to live with pain or uncertainty. A single visit can help you understand
+        what's happening and what your options are. No pressure, no rush — just clear guidance.
+      </p>
+    </div>
+
+    <!-- HI -->
+    <div data-lang="hi">
+      <h2 class="section-title">हड्डी, जोड़ या पीठ की तकलीफ है?</h2>
+      <p class="section-subtitle">एक बार आकर मिलें — सही जाँच ही इलाज की शुरुआत है।</p>
+      <div class="divider"></div>
+      <p class="contact-reassurance">
+        दर्द के साथ जीते रहने की जरूरत नहीं है। एक बार की मुलाकात में ही समझ आ जाता है कि
+        समस्या क्या है और इलाज के क्या विकल्प हैं। कोई दबाव नहीं, कोई जल्दी नहीं।
+      </p>
+    </div>
+
+    <div class="contact-cta-group">
+      <a href="tel:+91XXXXXXXXXX" class="btn btn-call" style="font-size:1rem; padding:15px 32px;">
+        📞 <span data-lang="en">Call the Clinic</span><span data-lang="hi">क्लिनिक को कॉल करें</span>
+      </a>
+      <a href="https://wa.me/91XXXXXXXXXX" class="btn btn-whatsapp" style="font-size:1rem; padding:15px 32px;">
+        💬 WhatsApp
+      </a>
+      <a href="https://maps.google.com/?q=House+151+Civil+Lines+Fatehpur+UP" target="_blank" class="btn btn-directions" style="font-size:1rem; padding:15px 32px;">
+        📍 <span data-lang="en">Get Directions</span><span data-lang="hi">रास्ता देखें</span>
+      </a>
+    </div>
+
+    <div class="contact-info-row">
+      <div class="contact-info-item">
+        <strong><span data-lang="en">Address</span><span data-lang="hi">पता</span></strong>
+        <span data-lang="en">House No. 151, Civil Lines, Fatehpur, UP – 212601</span>
+        <span data-lang="hi">मकान नं. 151, सिविल लाइन्स, फतेहपुर – 212601</span>
+      </div>
+      <div class="contact-info-item">
+        <strong><span data-lang="en">OPD Hours</span><span data-lang="hi">OPD समय</span></strong>
+        <span data-lang="en">Fri–Wed: 9–2 AM &amp; 4–8 PM | Sun: 9–5 PM</span>
+        <span data-lang="hi">शुक्र–बुध: सुबह 9–2, शाम 4–8 | रवि: 9–5</span>
+      </div>
+      <div class="contact-info-item">
+        <strong><span data-lang="en">Closed On</span><span data-lang="hi">छुट्टी</span></strong>
+        <span data-lang="en">Thursday</span>
+        <span data-lang="hi">गुरुवार को बंद</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== SECTION 8: SEO FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <h4>Ridhima Polyclinic &amp; Ortho Spine Center</h4>
+      <p>Dr. Aditya Bajpai — MBBS, D. Ortho</p>
+      <p>House No. 151, Near DM Office Road, Civil Lines,<br />
+         Fatehpur, Uttar Pradesh – 212601</p>
+      <p>OPD: Friday–Wednesday | Closed Thursday</p>
+      <div class="disclaimer">
+        The information on this website is for general awareness only and does not
+        constitute medical advice. Please consult Dr. Bajpai directly for diagnosis
+        and treatment. No guarantees or assured outcomes are implied.
+      </div>
+    </div>
+    <div>
+      <h4>SEO Keywords (for search visibility)</h4>
+      <p class="footer-seo-keywords">
+        Best Ortho Doctor in Fatehpur | Orthopedic Clinic Fatehpur UP |
+        Knee Specialist Fatehpur | Spine Doctor Fatehpur | Bone Doctor Fatehpur |
+        ACL Surgery Fatehpur | Knee Replacement Fatehpur | Hip Replacement Fatehpur |
+        Joint Replacement Surgeon Fatehpur | Sports Injury Treatment Fatehpur |
+        Slip Disc Treatment Fatehpur | Back Pain Specialist Fatehpur UP |
+        Ortho Clinic Near DM Office Fatehpur | Arthroscopy Surgeon Fatehpur |
+        Orthopedic Clinic Near Me Fatehpur | Best Bone Doctor Civil Lines Fatehpur |
+        Dr. Aditya Bajpai Fatehpur | Ridhima Polyclinic Fatehpur
+      </p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    © 2025 Ridhima Polyclinic &amp; Ortho Spine Center, Fatehpur, Uttar Pradesh.
+    All rights reserved. | Website content for informational purposes only.
+  </div>
+</footer>
+
+
+<!-- ===== LANGUAGE TOGGLE SCRIPT ===== -->
+<script>
+  function setLang(lang) {
+    const body = document.body;
+    const btnEn = document.getElementById('btn-en');
+    const btnHi = document.getElementById('btn-hi');
+
+    if (lang === 'hi') {
+      body.classList.add('lang-hi');
+      btnHi.classList.add('active');
+      btnEn.classList.remove('active');
+      btnHi.setAttribute('aria-pressed', 'true');
+      btnEn.setAttribute('aria-pressed', 'false');
+      document.documentElement.lang = 'hi';
+    } else {
+      body.classList.remove('lang-hi');
+      btnEn.classList.add('active');
+      btnHi.classList.remove('active');
+      btnEn.setAttribute('aria-pressed', 'true');
+      btnHi.setAttribute('aria-pressed', 'false');
+      document.documentElement.lang = 'en';
+    }
+  }
+
+  // Smooth scroll for all internal anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+</script>
+
+</body>
+</html>
